@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+.local/
+Dist/
+*.xcuserstate
+xcuserdata/
+*.log
+*.dSYM/
+*.app/
+*.zip
